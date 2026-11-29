@@ -115,14 +115,33 @@ function applyTheme(theme) {
     const isOpen = show !== undefined ? show : !drawer.classList.contains('open');
     drawer.classList.toggle('open', isOpen);
     hamburger.classList.toggle('active', isOpen);
+    hamburger.setAttribute('aria-expanded', isOpen);
     document.body.style.overflow = isOpen ? 'hidden' : '';
   }
 
-  hamburger.addEventListener('click', () => toggleMenu());
+  hamburger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    toggleMenu();
+  });
 
-  $$('.mobile-nav-link').forEach(link => {
+  // Close when clicking any nav link or footer action in the drawer
+  $$('.mobile-nav-link, .mobile-menu-footer a').forEach(link => {
     link.addEventListener('click', () => toggleMenu(false));
   });
+
+  // Close on Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) {
+      toggleMenu(false);
+    }
+  });
+
+  // Close when window resized to desktop
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 1024 && drawer.classList.contains('open')) {
+      toggleMenu(false);
+    }
+  }, { passive: true });
 })();
 
 /* ══════════════════════════════════════════════════════════

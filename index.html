@@ -1,592 +1,739 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light" data-page="home">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Murphlad Construction and Building Materials — Premium granite, stone dust, stone base, hardcore and asphalt direct from Ratcon Quarry, Ikija, Lagos Expressway, Ibadan." />
+  <meta name="description"
+    content="Murphlad Construction and Building Materials — Premium granite, stone dust, stone base, hardcore and asphalt direct from Ratcon Quarry, Ikija, Lagos Expressway, Ibadan." />
   <title>Murphlad — Premium Construction Materials &amp; Quarry Stones</title>
 
   <!-- Google Fonts: Cormorant Garamond + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css?v=3" />
   <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; padding: 0; background-color: #f8f7f4; color: #111f2c; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
-    .mobile-menu-drawer { display: none !important; }
-    .mobile-menu-drawer.open { display: flex !important; }
-    @media (min-width: 1025px) {
-      .mobile-menu-drawer { display: none !important; }
-      .hamburger-btn { display: none !important; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
     }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f8f7f4;
+      color: #111f2c;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    .mobile-menu-drawer {
+      display: none !important;
+    }
+
+    .mobile-menu-drawer.open {
+      display: flex !important;
+    }
+
+    @media (min-width: 1025px) {
+      .mobile-menu-drawer {
+        display: none !important;
+      }
+
+      .hamburger-btn {
+        display: none !important;
+      }
+    }
+
     @media (max-width: 1024px) {
-      .nav-links { display: none !important; }
-      .hamburger-btn { display: flex !important; }
+      .nav-links {
+        display: none !important;
+      }
+
+      .hamburger-btn {
+        display: flex !important;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<!-- ══════════════════════════════════════════════════════
+  <!-- ══════════════════════════════════════════════════════
      PAGE TRANSITION (Stone Veil)
 ════════════════════════════════════════════════════════ -->
-<div class="page-transition"></div>
+  <div class="page-transition"></div>
 
-<!-- ══════════════════════════════════════════════════════
+  <!-- ══════════════════════════════════════════════════════
      TOP ANNOUNCEMENT RIBBON
 ════════════════════════════════════════════════════════ -->
-<div class="top-ribbon">
-  <div class="container top-ribbon-inner">
-    <div class="top-ribbon-left">
-      <span class="top-ribbon-item">
-        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-        <span>Ratcon Quarry, Ikija &middot; Lagos Expressway, Ibadan</span>
-      </span>
-    </div>
-    <div class="top-ribbon-right">
-      <a href="tel:+2348055352334" class="top-ribbon-link">
-        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>080 5535 2334</span>
-      </a>
-      <a href="tel:+2348032196895" class="top-ribbon-link">
-        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>080 3219 6895</span>
-      </a>
-      <a href="https://wa.me/2348055352334" class="top-ribbon-link whatsapp" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.78 14.13c-.24.68-1.39 1.3-1.92 1.38-.49.08-1.12.11-3.23-.76-2.69-1.11-4.43-3.85-4.57-4.03-.13-.18-1.1-1.46-1.1-2.79 0-1.33.7-1.98.95-2.25.24-.27.53-.34.71-.34.18 0 .35 0 .5.01.16.01.38-.06.59.45.22.53.76 1.85.83 1.99.07.13.11.29.02.47-.09.18-.13.29-.26.44-.13.15-.28.34-.4.46-.13.13-.27.28-.12.54.15.26.68 1.12 1.45 1.81.99.89 1.83 1.16 2.09 1.29.26.13.41.11.56-.06.15-.18.66-.77.83-1.03.18-.26.35-.22.59-.13.24.09 1.54.73 1.81.86.26.13.44.2.5.31.06.12.06.69-.18 1.37z"/></svg>
-        <span>WhatsApp Order</span>
-      </a>
+  <div class="top-ribbon">
+    <div class="container top-ribbon-inner">
+      <div class="top-ribbon-left">
+        <span class="top-ribbon-item">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+          </svg>
+          <span>Ratcon Quarry, Ikija &middot; Lagos Expressway, Ibadan</span>
+        </span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="tel:+2348055352334" class="top-ribbon-link">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+          </svg>
+          <span>080 5535 2334</span>
+        </a>
+        <a href="tel:+2348032196895" class="top-ribbon-link">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+          </svg>
+          <span>080 3219 6895</span>
+        </a>
+        <a href="https://wa.me/2348055352334" class="top-ribbon-link whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.78 14.13c-.24.68-1.39 1.3-1.92 1.38-.49.08-1.12.11-3.23-.76-2.69-1.11-4.43-3.85-4.57-4.03-.13-.18-1.1-1.46-1.1-2.79 0-1.33.7-1.98.95-2.25.24-.27.53-.34.71-.34.18 0 .35 0 .5.01.16.01.38-.06.59.45.22.53.76 1.85.83 1.99.07.13.11.29.02.47-.09.18-.13.29-.26.44-.13.15-.28.34-.4.46-.13.13-.27.28-.12.54.15.26.68 1.12 1.45 1.81.99.89 1.83 1.16 2.09 1.29.26.13.41.11.56-.06.15-.18.66-.77.83-1.03.18-.26.35-.22.59-.13.24.09 1.54.73 1.81.86.26.13.44.2.5.31.06.12.06.69-.18 1.37z" />
+          </svg>
+          <span>WhatsApp Order</span>
+        </a>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- ══════════════════════════════════════════════════════
+  <!-- ══════════════════════════════════════════════════════
      STICKY NAVIGATION BAR
 ════════════════════════════════════════════════════════ -->
-<header class="site-header" id="siteHeader">
-  <div class="container navbar-inner">
-    <a class="logo" href="index.html" aria-label="Murphlad Home">
-      <span class="logo-mark">
-        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z"/></svg>
-      </span>
-      <span class="logo-text">Murphlad<em>.</em></span>
-    </a>
-
-    <!-- Desktop Navigation -->
-    <nav class="nav-links" aria-label="Main Navigation">
-      <a href="index.html" class="nav-link" data-nav="home">Home</a>
-      <a href="products.html" class="nav-link" data-nav="products">Materials Catalog</a>
-      <a href="about.html" class="nav-link" data-nav="about">Quarry Heritage</a>
-      <a href="guide.html" class="nav-link" data-nav="guide">Grade &amp; Use Guide</a>
-      <a href="contact.html" class="nav-link" data-nav="contact">Contact &amp; Location</a>
-    </nav>
-
-    <!-- Header Actions -->
-    <div class="navbar-actions">
-      <button class="header-icon-btn theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <svg id="themeIcon" viewBox="0 0 24 24"><path d="M12.3 2a10 10 0 0 0-.19 20 10 10 0 0 0 8.7-5.11 8 8 0 0 1-8.51-14.89z"/></svg>
-      </button>
-
-      <button class="header-icon-btn cart-btn" id="cartBtn" aria-label="Open order list">
-        <svg viewBox="0 0 24 24"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z"/></svg>
-        <span class="cart-count">0</span>
-      </button>
-
-      <a href="https://wa.me/2348055352334" class="btn btn--gold btn--sm" target="_blank" rel="noopener">
-        <span>Order on WhatsApp</span>
-      </a>
-
-      <!-- Mobile Hamburger -->
-      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-
-  <!-- Mobile Dropdown Drawer -->
-  <div class="mobile-menu-drawer" id="mobileMenuDrawer">
-    <nav class="mobile-nav-list">
-      <a href="index.html" class="mobile-nav-link" data-nav="home">
-        <span>Home Overview</span>
-        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
-      </a>
-      <a href="products.html" class="mobile-nav-link" data-nav="products">
-        <span>Materials Catalog</span>
-        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
-      </a>
-      <a href="about.html" class="mobile-nav-link" data-nav="about">
-        <span>Quarry Heritage</span>
-        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
-      </a>
-      <a href="guide.html" class="mobile-nav-link" data-nav="guide">
-        <span>Grade &amp; Use Guide</span>
-        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
-      </a>
-      <a href="contact.html" class="mobile-nav-link" data-nav="contact">
-        <span>Contact &amp; Location</span>
-        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
-      </a>
-    </nav>
-    <div class="mobile-menu-footer">
-      <a href="tel:+2348055352334" class="btn btn--gold btn--full">
-        <span>Call 080 5535 2334</span>
-      </a>
-      <a href="https://wa.me/2348055352334" class="btn btn--outline-dark btn--full" target="_blank" rel="noopener">
-        <span>WhatsApp Quarry Desk</span>
-      </a>
-    </div>
-  </div>
-</header>
-
-<!-- ══════════════════════════════════════════════════════
-     HERO SECTION
-════════════════════════════════════════════════════════ -->
-<section class="hero" id="hero">
-  <div class="hero-media">
-    <div class="hero-bg-images">
-      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1800&q=80')"></div>
-      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=1800&q=80')"></div>
-      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80')"></div>
-    </div>
-    <div class="hero-overlay"></div>
-  </div>
-
-  <div class="hero-particles" aria-hidden="true">
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-  </div>
-
-  <div class="hero-content container">
-    <div class="hero-badge reveal-up">
-      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-      <span>Ratcon Quarry &middot; Ikija &middot; Lagos Expressway, Ibadan</span>
-    </div>
-    <h1 class="hero-title reveal-up delay-1">
-      Built on<br /><em>Solid Ground.</em>
-    </h1>
-    <p class="hero-sub reveal-up delay-2">
-      Direct from Ratcon Quarry, Ikija: high-strength granite aggregates, compaction stone base, hardcore, and hot-mix asphalt engineered for commercial, civic, and residential engineering across Nigeria.
-    </p>
-    <div class="hero-actions reveal-up delay-3">
-      <a href="products.html" class="btn btn--gold btn--lg">
-        <span>Browse All Materials</span>
-      </a>
-      <a href="contact.html" class="btn btn--outline-light btn--lg">
-        <span>Request Custom Quote</span>
-      </a>
-    </div>
-    <div class="hero-stats reveal-up delay-4">
-      <div class="hero-stat">
-        <strong>15+</strong><span>Years Operating</span>
-      </div>
-      <div class="hero-stat-divider"></div>
-      <div class="hero-stat">
-        <strong>8</strong><span>Standard Grades</span>
-      </div>
-      <div class="hero-stat-divider"></div>
-      <div class="hero-stat">
-        <strong>100%</strong><span>Quarry Direct</span>
-      </div>
-      <div class="hero-stat-divider"></div>
-      <div class="hero-stat">
-        <strong>24/7</strong><span>Tippers &amp; Haulage</span>
-      </div>
-    </div>
-  </div>
-
-  <a href="#featured" class="scroll-cue" aria-label="Scroll down">
-    <span class="scroll-cue-line"></span>
-    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
-  </a>
-</section>
-
-<!-- ══════════════════════════════════════════════════════
-     TRUST BAND
-════════════════════════════════════════════════════════ -->
-<div class="trust-band">
-  <div class="trust-marquee">
-    <span><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg> Quarry-Direct Sourcing</span>
-    <span><svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg> Bulk Fleet Haulage Across Oyo &amp; Ogun</span>
-    <span><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Certified Aggregates &amp; Sieve Compliant</span>
-    <span><svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z"/></svg> Instant WhatsApp Dispatch</span>
-    <span><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z"/></svg> Trusted by Civil Engineering Contractors</span>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════
-     FEATURED MATERIALS PREVIEW
-══════════════════════════════════════════════════════ -->
-<section class="featured-section" id="featured">
-  <div class="container">
-    <div class="section-header reveal-up">
-      <div class="section-label">Essential Aggregates</div>
-      <h2 class="section-title">Selected Quarry Materials</h2>
-      <p class="section-sub">Precision-crushed and sorted for high-compaction foundations, monolithic concrete casting, and durable roadway surfacing.</p>
-    </div>
-
-    <div class="featured-grid">
-      <!-- Granite 1/2" -->
-      <article class="product-card reveal-card">
-        <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1565008576549-57569a49371d?w=600&q=80" alt="Granite 1/2 inch aggregate" loading="lazy" />
-          <div class="product-img-overlay">
-            <span class="product-grade-badge">Structural</span>
-          </div>
-        </div>
-        <div class="product-body">
-          <div class="product-category-tag">Granite</div>
-          <h3 class="product-name">Granite <span>1/2"</span></h3>
-          <p class="product-desc">The industry standard aggregate for reinforced concrete slabs, structural beams, and high-strength block production.</p>
-          <div class="product-price-row">
-            <div class="product-price request">Request Price</div>
-            <div class="product-unit">per tonne</div>
-          </div>
-          <div class="product-actions">
-            <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
-              <span>View in Catalog &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Granite 3/4" Down -->
-      <article class="product-card reveal-card">
-        <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Granite 3/4 down aggregate" loading="lazy" />
-          <div class="product-img-overlay">
-            <span class="product-grade-badge">Heavy Duty</span>
-          </div>
-        </div>
-        <div class="product-body">
-          <div class="product-category-tag">Granite</div>
-          <h3 class="product-name">Granite <span>3/4" Down</span></h3>
-          <p class="product-desc">Graded coarse aggregate blended with fines for optimal compaction beneath heavy traffic roadbeds and driveways.</p>
-          <div class="product-price-row">
-            <div class="product-price request">Request Price</div>
-            <div class="product-unit">per tonne</div>
-          </div>
-          <div class="product-actions">
-            <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
-              <span>View in Catalog &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Stone Base -->
-      <article class="product-card reveal-card">
-        <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Stone base road foundation" loading="lazy" />
-          <div class="product-img-overlay">
-            <span class="product-grade-badge">Road Sub-Base</span>
-          </div>
-        </div>
-        <div class="product-body">
-          <div class="product-category-tag">Road Base</div>
-          <h3 class="product-name">Stone <span>Base</span></h3>
-          <p class="product-desc">Dense, interlocking crushed stone matrix engineered as an uncompromising foundation course for highway pavement.</p>
-          <div class="product-price-row">
-            <div class="product-price request">Request Price</div>
-            <div class="product-unit">per tonne</div>
-          </div>
-          <div class="product-actions">
-            <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
-              <span>View in Catalog &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Asphalt -->
-      <article class="product-card reveal-card">
-        <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?w=600&q=80" alt="Hot-mix asphalt paving" loading="lazy" />
-          <div class="product-img-overlay">
-            <span class="product-grade-badge">Premium Wearing</span>
-          </div>
-        </div>
-        <div class="product-body">
-          <div class="product-category-tag">Surfacing</div>
-          <h3 class="product-name">Asphalt <span>Hot-Mix</span></h3>
-          <p class="product-desc">Bituminous concrete designed for smooth riding surfaces, airport ramps, petrol station forecourts, and estate roads.</p>
-          <div class="product-price-row">
-            <div class="product-price request">Request Price</div>
-            <div class="product-unit">per tonne</div>
-          </div>
-          <div class="product-actions">
-            <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
-              <span>View in Catalog &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <div style="text-align:center;" class="reveal-up">
-      <a href="products.html" class="btn btn--gold btn--md">
-        <span>Explore All 8 Materials &amp; Order Online &rarr;</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════════
-     ABOUT SECTION
-════════════════════════════════════════════════════════ -->
-<section class="about-section">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-images reveal-up">
-        <div class="about-img-primary">
-          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Ratcon quarry blasting and crushing operations" loading="lazy" />
-        </div>
-        <div class="about-img-secondary">
-          <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&q=80" alt="Crushed granite aggregates" loading="lazy" />
-          <div class="about-img-badge">
-            <strong>Ratcon Quarry</strong>
-            <span>Ikija &middot; Ibadan</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="about-content reveal-up delay-1">
-        <div class="section-label">Quarry Heritage</div>
-        <h2 class="section-title">The Foundation Behind Western Nigeria's Landmarks</h2>
-        <p>
-          Murphlad Construction and Building Materials is strategically established at the Ratcon Quarry site in Ikija, directly along the Lagos-Ibadan Expressway. From this geographic nexus, we control extraction, crushing, screen-sizing, and fleet haulage under one rigorous standard.
-        </p>
-        <p>
-          Whether executing multi-kilometer highway expansions or residential foundations, our partners rely on predictable compaction factors, angular interlocking stone geometries, and honest weighing bridge logistics.
-        </p>
-
-        <div class="about-pillars">
-          <div class="about-pillar">
-            <div class="pillar-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
-            </div>
-            <div>
-              <strong>Direct Sieve-Certified Grading</strong>
-              <span>Guaranteed aggregate consistency without clay or soil contaminants</span>
-            </div>
-          </div>
-          <div class="about-pillar">
-            <div class="pillar-icon">
-              <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
-            </div>
-            <div>
-              <strong>High-Capacity 30T &amp; 20T Fleet</strong>
-              <span>Prompt site delivery across Ibadan, Lagos corridors, and surrounding states</span>
-            </div>
-          </div>
-        </div>
-
-        <div style="margin-top: 0.5rem;">
-          <a href="about.html" class="btn btn--gold btn--md">
-            <span>Read Our Quarry Story &rarr;</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════════
-     PARALLAX QUOTE BANNER
-══════════════════════════════════════════════════════ -->
-<section class="parallax-banner" aria-hidden="true">
-  <div class="parallax-banner-bg" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80')"></div>
-  <div class="parallax-banner-overlay"></div>
-  <div class="parallax-banner-content container">
-    <blockquote>
-      &ldquo;Every enduring monument, highway, and bridge begins with the density of the rock beneath it.&rdquo;
-    </blockquote>
-    <cite>&mdash; Murphlad Construction &amp; Building Materials &middot; Ibadan, Nigeria</cite>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════════
-     CALL TO ACTION BANNER
-══════════════════════════════════════════════════════ -->
-<section class="cta-band">
-  <div class="container reveal-up">
-    <div class="section-label">Direct Quarry Procurement</div>
-    <h2 class="section-title">Ready to Supply Your Site?</h2>
-    <p class="section-sub" style="margin-bottom: 2rem;">
-      Speak directly with our quarry dispatch desk or create an instant materials bill through our online catalog.
-    </p>
-    <div class="cta-band-actions">
-      <a href="products.html" class="btn btn--gold btn--lg">
-        <span>Assemble Material Order</span>
-      </a>
-      <a href="https://wa.me/2348055352334" class="btn btn--outline-dark btn--lg" target="_blank" rel="noopener">
-        <span>WhatsApp Dispatch Desk</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════════
-     SITE FOOTER
-══════════════════════════════════════════════════════ -->
-<footer class="site-footer">
-  <div class="footer-top container">
-    <div class="footer-brand">
-      <a class="logo" href="index.html">
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html" aria-label="Murphlad Home">
         <span class="logo-mark">
-          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z"/></svg>
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z" />
+          </svg>
         </span>
         <span class="logo-text">Murphlad<em>.</em></span>
       </a>
-      <p>Premium granite aggregates, road base materials, hardcore fills, and asphalt supplies direct from Ratcon Quarry, Ikija along the Lagos Expressway, Ibadan.</p>
-      <div class="footer-socials">
-        <a href="https://wa.me/2348055352334" aria-label="WhatsApp" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z"/></svg>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-nav="home">Home</a>
+        <a href="products.html" class="nav-link" data-nav="products">Materials Catalog</a>
+        <a href="about.html" class="nav-link" data-nav="about">Quarry Heritage</a>
+        <a href="guide.html" class="nav-link" data-nav="guide">Grade &amp; Use Guide</a>
+        <a href="contact.html" class="nav-link" data-nav="contact">Contact &amp; Location</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="navbar-actions">
+        <button class="header-icon-btn theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg id="themeIcon" viewBox="0 0 24 24">
+            <path d="M12.3 2a10 10 0 0 0-.19 20 10 10 0 0 0 8.7-5.11 8 8 0 0 1-8.51-14.89z" />
+          </svg>
+        </button>
+
+        <button class="header-icon-btn cart-btn" id="cartBtn" aria-label="Open order list">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z" />
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+
+        <a href="https://wa.me/2348055352334" class="btn btn--gold btn--sm" target="_blank" rel="noopener">
+          <span>Order on WhatsApp</span>
         </a>
-        <a href="tel:+2348055352334" aria-label="Phone">
-          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        </a>
+
+        <!-- Mobile Hamburger -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
 
-    <div class="footer-links-group">
-      <h4>Navigation</h4>
-      <ul>
-        <li><a href="index.html">Home Overview</a></li>
-        <li><a href="products.html">Materials Catalog</a></li>
-        <li><a href="about.html">Quarry Heritage</a></li>
-        <li><a href="guide.html">Grade &amp; Use Guide</a></li>
-        <li><a href="contact.html">Contact &amp; Location</a></li>
-      </ul>
+    <!-- Mobile Dropdown Drawer -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <nav class="mobile-nav-list">
+        <a href="index.html" class="mobile-nav-link" data-nav="home">
+          <span>Home Overview</span>
+          <svg viewBox="0 0 24 24">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
+          </svg>
+        </a>
+        <a href="products.html" class="mobile-nav-link" data-nav="products">
+          <span>Materials Catalog</span>
+          <svg viewBox="0 0 24 24">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
+          </svg>
+        </a>
+        <a href="about.html" class="mobile-nav-link" data-nav="about">
+          <span>Quarry Heritage</span>
+          <svg viewBox="0 0 24 24">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
+          </svg>
+        </a>
+        <a href="guide.html" class="mobile-nav-link" data-nav="guide">
+          <span>Grade &amp; Use Guide</span>
+          <svg viewBox="0 0 24 24">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
+          </svg>
+        </a>
+        <a href="contact.html" class="mobile-nav-link" data-nav="contact">
+          <span>Contact &amp; Location</span>
+          <svg viewBox="0 0 24 24">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
+          </svg>
+        </a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <a href="tel:+2348055352334" class="btn btn--gold btn--full">
+          <span>Call 080 5535 2334</span>
+        </a>
+        <a href="https://wa.me/2348055352334" class="btn btn--outline-dark btn--full" target="_blank" rel="noopener">
+          <span>WhatsApp Quarry Desk</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════
+     HERO SECTION
+════════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <div class="hero-bg-images">
+        <div class="hero-slide active"
+          style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1800&q=80')">
+        </div>
+        <div class="hero-slide"
+          style="background-image:url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=1800&q=80')"></div>
+        <div class="hero-slide"
+          style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80')"></div>
+      </div>
+      <div class="hero-overlay"></div>
     </div>
 
-    <div class="footer-links-group">
-      <h4>Materials</h4>
-      <ul>
-        <li><a href="products.html">Granite 3/8&quot;</a></li>
-        <li><a href="products.html">Granite 1/2&quot;</a></li>
-        <li><a href="products.html">Granite 3/4&quot; Down</a></li>
-        <li><a href="products.html">Granite 3/4&quot; Up</a></li>
-        <li><a href="products.html">Stone Dust &amp; Base</a></li>
-        <li><a href="products.html">Hardcore &amp; Asphalt</a></li>
-      </ul>
+    <div class="hero-particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
     </div>
 
-    <div class="footer-links-group">
-      <h4>Quarry Desk</h4>
-      <ul>
-        <li><a href="tel:+2348055352334">080 5535 2334</a></li>
-        <li><a href="tel:+2348032196895">080 3219 6895</a></li>
-        <li><a href="https://wa.me/2348055352334" target="_blank" rel="noopener">WhatsApp Direct</a></li>
-        <li>Ratcon Quarry, Ikija</li>
-        <li>Lagos Expressway, Ibadan</li>
-      </ul>
+    <div class="hero-content container">
+      <div class="hero-badge reveal-up">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+        </svg>
+        <span>Ratcon Quarry &middot; Ikija &middot; Lagos Expressway, Ibadan</span>
+      </div>
+      <h1 class="hero-title reveal-up delay-1">
+        Built on<br /><em>Solid Ground.</em>
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        Direct from Ratcon Quarry, Ikija: high-strength granite aggregates, compaction stone base, hardcore, and hot-mix
+        asphalt engineered for commercial, civic, and residential engineering across Nigeria.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="products.html" class="btn btn--gold btn--lg">
+          <span>Browse All Materials</span>
+        </a>
+        <a href="contact.html" class="btn btn--outline-light btn--lg">
+          <span>Request Custom Quote</span>
+        </a>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="hero-stat">
+          <strong>5+</strong><span>Years Operating</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>8</strong><span>Standard Grades</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>100%</strong><span>Quarry Direct</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>24/7</strong><span>Tippers &amp; Haulage</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#featured" class="scroll-cue" aria-label="Scroll down">
+      <span class="scroll-cue-line"></span>
+      <svg viewBox="0 0 24 24">
+        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+      </svg>
+    </a>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+     TRUST BAND
+════════════════════════════════════════════════════════ -->
+  <div class="trust-band">
+    <div class="trust-marquee">
+      <span><svg viewBox="0 0 24 24">
+          <path
+            d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+        </svg> Quarry-Direct Sourcing</span>
+      <span><svg viewBox="0 0 24 24">
+          <path
+            d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+        </svg> Bulk Fleet Haulage Across Oyo &amp; Ogun</span>
+      <span><svg viewBox="0 0 24 24">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+        </svg> Certified Aggregates &amp; Sieve Compliant</span>
+      <span><svg viewBox="0 0 24 24">
+          <path
+            d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z" />
+        </svg> Instant WhatsApp Dispatch</span>
+      <span><svg viewBox="0 0 24 24">
+          <path
+            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z" />
+        </svg> Trusted by Civil Engineering Contractors</span>
     </div>
   </div>
 
-  <div class="footer-bottom container">
-    <span>&copy; 2026 Murphlad Construction and Building Materials. All rights reserved.</span>
-    <span>Ratcon Quarry &middot; Ikija &middot; Ibadan, Oyo State</span>
-  </div>
-</footer>
+  <!-- ══════════════════════════════════════════════════════
+     FEATURED MATERIALS PREVIEW
+══════════════════════════════════════════════════════ -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Essential Aggregates</div>
+        <h2 class="section-title">Selected Quarry Materials</h2>
+        <p class="section-sub">Precision-crushed and sorted for high-compaction foundations, monolithic concrete
+          casting, and durable roadway surfacing.</p>
+      </div>
 
-<!-- ══════════════════════════════════════════════════════
+      <div class="featured-grid">
+        <!-- Granite 1/2" -->
+        <article class="product-card reveal-card">
+          <div class="product-img-wrap">
+            <img class="product-img" src="https://images.unsplash.com/photo-1565008576549-57569a49371d?w=600&q=80"
+              alt="Granite 1/2 inch aggregate" loading="lazy" />
+            <div class="product-img-overlay">
+              <span class="product-grade-badge">Structural</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <div class="product-category-tag">Granite</div>
+            <h3 class="product-name">Granite <span>1/2"</span></h3>
+            <p class="product-desc">The industry standard aggregate for reinforced concrete slabs, structural beams, and
+              high-strength block production.</p>
+            <div class="product-price-row">
+              <div class="product-price request">Request Price</div>
+              <div class="product-unit">per tonne</div>
+            </div>
+            <div class="product-actions">
+              <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
+                <span>View in Catalog &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Granite 3/4" Down -->
+        <article class="product-card reveal-card">
+          <div class="product-img-wrap">
+            <img class="product-img" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80"
+              alt="Granite 3/4 down aggregate" loading="lazy" />
+            <div class="product-img-overlay">
+              <span class="product-grade-badge">Heavy Duty</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <div class="product-category-tag">Granite</div>
+            <h3 class="product-name">Granite <span>3/4" Down</span></h3>
+            <p class="product-desc">Graded coarse aggregate blended with fines for optimal compaction beneath heavy
+              traffic roadbeds and driveways.</p>
+            <div class="product-price-row">
+              <div class="product-price request">Request Price</div>
+              <div class="product-unit">per tonne</div>
+            </div>
+            <div class="product-actions">
+              <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
+                <span>View in Catalog &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Stone Base -->
+        <article class="product-card reveal-card">
+          <div class="product-img-wrap">
+            <img class="product-img" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80"
+              alt="Stone base road foundation" loading="lazy" />
+            <div class="product-img-overlay">
+              <span class="product-grade-badge">Road Sub-Base</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <div class="product-category-tag">Road Base</div>
+            <h3 class="product-name">Stone <span>Base</span></h3>
+            <p class="product-desc">Dense, interlocking crushed stone matrix engineered as an uncompromising foundation
+              course for highway pavement.</p>
+            <div class="product-price-row">
+              <div class="product-price request">Request Price</div>
+              <div class="product-unit">per tonne</div>
+            </div>
+            <div class="product-actions">
+              <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
+                <span>View in Catalog &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Asphalt -->
+        <article class="product-card reveal-card">
+          <div class="product-img-wrap">
+            <img class="product-img" src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?w=600&q=80"
+              alt="Hot-mix asphalt paving" loading="lazy" />
+            <div class="product-img-overlay">
+              <span class="product-grade-badge">Premium Wearing</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <div class="product-category-tag">Surfacing</div>
+            <h3 class="product-name">Asphalt <span>Hot-Mix</span></h3>
+            <p class="product-desc">Bituminous concrete designed for smooth riding surfaces, airport ramps, petrol
+              station forecourts, and estate roads.</p>
+            <div class="product-price-row">
+              <div class="product-price request">Request Price</div>
+              <div class="product-unit">per tonne</div>
+            </div>
+            <div class="product-actions">
+              <a href="products.html" class="add-to-order-btn" style="text-decoration:none;">
+                <span>View in Catalog &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center;" class="reveal-up">
+        <a href="products.html" class="btn btn--gold btn--md">
+          <span>Explore All 8 Materials &amp; Order Online &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+     ABOUT SECTION
+════════════════════════════════════════════════════════ -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal-up">
+          <div class="about-img-primary">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80"
+              alt="Ratcon quarry blasting and crushing operations" loading="lazy" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&q=80"
+              alt="Crushed granite aggregates" loading="lazy" />
+            <div class="about-img-badge">
+              <strong>Ratcon Quarry</strong>
+              <span>Ikija &middot; Ibadan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-up delay-1">
+          <div class="section-label">Quarry Heritage</div>
+          <h2 class="section-title">The Foundation Behind Western Nigeria's Landmarks</h2>
+          <p>
+            Murphlad Construction and Building Materials is strategically established at the Ratcon Quarry site in
+            Ikija, directly along the Lagos-Ibadan Expressway. From this geographic nexus, we control extraction,
+            crushing, screen-sizing, and fleet haulage under one rigorous standard.
+          </p>
+          <p>
+            Whether executing multi-kilometer highway expansions or residential foundations, our partners rely on
+            predictable compaction factors, angular interlocking stone geometries, and honest weighing bridge logistics.
+          </p>
+
+          <div class="about-pillars">
+            <div class="about-pillar">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+                </svg>
+              </div>
+              <div>
+                <strong>Direct Sieve-Certified Grading</strong>
+                <span>Guaranteed aggregate consistency without clay or soil contaminants</span>
+              </div>
+            </div>
+            <div class="about-pillar">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+                </svg>
+              </div>
+              <div>
+                <strong>High-Capacity 30T &amp; 20T Fleet</strong>
+                <span>Prompt site delivery across Ibadan, Lagos corridors, and surrounding states</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 0.5rem;">
+            <a href="about.html" class="btn btn--gold btn--md">
+              <span>Read Our Quarry Story &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+     PARALLAX QUOTE BANNER
+══════════════════════════════════════════════════════ -->
+  <section class="parallax-banner" aria-hidden="true">
+    <div class="parallax-banner-bg"
+      style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80')"></div>
+    <div class="parallax-banner-overlay"></div>
+    <div class="parallax-banner-content container">
+      <blockquote>
+        &ldquo;Every enduring monument, highway, and bridge begins with the density of the rock beneath it.&rdquo;
+      </blockquote>
+      <cite>&mdash; Murphlad Construction &amp; Building Materials &middot; Ibadan, Nigeria</cite>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+     CALL TO ACTION BANNER
+══════════════════════════════════════════════════════ -->
+  <section class="cta-band">
+    <div class="container reveal-up">
+      <div class="section-label">Direct Quarry Procurement</div>
+      <h2 class="section-title">Ready to Supply Your Site?</h2>
+      <p class="section-sub" style="margin-bottom: 2rem;">
+        Speak directly with our quarry dispatch desk or create an instant materials bill through our online catalog.
+      </p>
+      <div class="cta-band-actions">
+        <a href="products.html" class="btn btn--gold btn--lg">
+          <span>Assemble Material Order</span>
+        </a>
+        <a href="https://wa.me/2348055352334" class="btn btn--outline-dark btn--lg" target="_blank" rel="noopener">
+          <span>WhatsApp Dispatch Desk</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+     SITE FOOTER
+══════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-top container">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z" />
+            </svg>
+          </span>
+          <span class="logo-text">Murphlad<em>.</em></span>
+        </a>
+        <p>Premium granite aggregates, road base materials, hardcore fills, and asphalt supplies direct from Ratcon
+          Quarry, Ikija along the Lagos Expressway, Ibadan.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/2348055352334" aria-label="WhatsApp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z" />
+            </svg>
+          </a>
+          <a href="tel:+2348055352334" aria-label="Phone">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home Overview</a></li>
+          <li><a href="products.html">Materials Catalog</a></li>
+          <li><a href="about.html">Quarry Heritage</a></li>
+          <li><a href="guide.html">Grade &amp; Use Guide</a></li>
+          <li><a href="contact.html">Contact &amp; Location</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Materials</h4>
+        <ul>
+          <li><a href="products.html">Granite 3/8&quot;</a></li>
+          <li><a href="products.html">Granite 1/2&quot;</a></li>
+          <li><a href="products.html">Granite 3/4&quot; Down</a></li>
+          <li><a href="products.html">Granite 3/4&quot; Up</a></li>
+          <li><a href="products.html">Stone Dust &amp; Base</a></li>
+          <li><a href="products.html">Hardcore &amp; Asphalt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Quarry Desk</h4>
+        <ul>
+          <li><a href="tel:+2348055352334">080 5535 2334</a></li>
+          <li><a href="tel:+2348032196895">080 3219 6895</a></li>
+          <li><a href="https://wa.me/2348055352334" target="_blank" rel="noopener">WhatsApp Direct</a></li>
+          <li>Ratcon Quarry, Ikija</li>
+          <li>Lagos Expressway, Ibadan</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <span>&copy; 2026 Murphlad Construction and Building Materials. All rights reserved.</span>
+      <span>Ratcon Quarry &middot; Ikija &middot; Ibadan, Oyo State</span>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
      CART / ORDER LIST DRAWER
 ════════════════════════════════════════════════════════ -->
-<div class="drawer-overlay" id="drawerOverlay"></div>
-<aside class="cart-drawer" id="cartDrawer" aria-label="Order list" role="complementary">
-  <div class="cart-drawer-header">
-    <h2>
-      <svg viewBox="0 0 24 24"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z"/></svg>
-      <span>Your Order List</span>
-    </h2>
-    <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close order drawer">
-      <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-    </button>
-  </div>
-  <div class="cart-drawer-body" id="cartBody">
-    <div class="cart-empty" id="cartEmpty">
-      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z"/></svg>
-      <p>No materials selected yet. Browse our catalog and configure tonnage for direct WhatsApp dispatch.</p>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Order list" role="complementary">
+    <div class="cart-drawer-header">
+      <h2>
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z" />
+        </svg>
+        <span>Your Order List</span>
+      </h2>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close order drawer">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
     </div>
-  </div>
-  <div class="cart-drawer-footer">
-    <div class="cart-summary" id="cartSummary" style="display:none;">
-      <div class="cart-summary-row">
-        <span>Total Tonnage Count:</span>
-        <strong id="cartTotalItems">0</strong>
+    <div class="cart-drawer-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H6v-4h6v4zm0-6H6V7h6v4zm7 6h-5v-4h5v4zm0-6h-5V7h5v4z" />
+        </svg>
+        <p>No materials selected yet. Browse our catalog and configure tonnage for direct WhatsApp dispatch.</p>
       </div>
-      <p class="cart-note">Tonnage pricing and haulage estimates will be finalized via WhatsApp invoice.</p>
     </div>
-    <button class="btn btn--gold btn--full" id="checkoutBtn" style="display:none;">
-      <span>Proceed to Order Dispatch</span>
-    </button>
-  </div>
-</aside>
+    <div class="cart-drawer-footer">
+      <div class="cart-summary" id="cartSummary" style="display:none;">
+        <div class="cart-summary-row">
+          <span>Total Tonnage Count:</span>
+          <strong id="cartTotalItems">0</strong>
+        </div>
+        <p class="cart-note">Tonnage pricing and haulage estimates will be finalized via WhatsApp invoice.</p>
+      </div>
+      <button class="btn btn--gold btn--full" id="checkoutBtn" style="display:none;">
+        <span>Proceed to Order Dispatch</span>
+      </button>
+    </div>
+  </aside>
 
-<!-- ══════════════════════════════════════════════════════
+  <!-- ══════════════════════════════════════════════════════
      CHECKOUT MODAL
 ══════════════════════════════════════════════════════ -->
-<div class="modal-overlay" id="modalOverlay">
-  <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
-    <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close checkout">
-      <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 17.59 13.41 12z"/></svg>
-    </button>
-    <div class="checkout-modal-header">
-      <div class="modal-icon">
-        <svg viewBox="0 0 24 24"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z"/></svg>
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close checkout">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 17.59 13.41 12z" />
+        </svg>
+      </button>
+      <div class="checkout-modal-header">
+        <div class="modal-icon">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z" />
+          </svg>
+        </div>
+        <h2 id="checkoutTitle">Complete Quarry Order</h2>
+        <p>Provide your delivery location and our dispatch desk will confirm tonnage rates.</p>
       </div>
-      <h2 id="checkoutTitle">Complete Quarry Order</h2>
-      <p>Provide your delivery location and our dispatch desk will confirm tonnage rates.</p>
+      <form class="checkout-form" id="checkoutForm" novalidate>
+        <div class="form-group">
+          <label for="cName">Full Name / Company *</label>
+          <input type="text" id="cName" name="name" placeholder="e.g. Engr. Babatunde Lawal" required
+            autocomplete="name" />
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="cPhone">Contact Phone Number *</label>
+          <input type="tel" id="cPhone" name="phone" placeholder="e.g. 0803XXXXXXX" required autocomplete="tel" />
+          <span class="form-error" id="phoneError"></span>
+        </div>
+        <div class="form-group">
+          <label for="cAddress">Delivery Site Address *</label>
+          <textarea id="cAddress" name="address" rows="3" placeholder="Exact project site address, town, and landmark"
+            required></textarea>
+          <span class="form-error" id="addressError"></span>
+        </div>
+        <div class="form-group">
+          <label for="cNote">Delivery Instructions <span class="optional">(Optional)</span></label>
+          <textarea id="cNote" name="note" rows="2"
+            placeholder="Tipper access constraints, delivery schedule, etc."></textarea>
+        </div>
+
+        <div class="checkout-order-summary" id="checkoutOrderSummary"></div>
+
+        <div class="checkout-actions">
+          <button type="submit" class="btn btn--gold btn--full">
+            <span>Send Order via WhatsApp</span>
+          </button>
+          <p class="checkout-disclaimer">Your order will open directly with our Ratcon Quarry dispatch numbers
+            (08055352334 / 08032196895).</p>
+        </div>
+      </form>
     </div>
-    <form class="checkout-form" id="checkoutForm" novalidate>
-      <div class="form-group">
-        <label for="cName">Full Name / Company *</label>
-        <input type="text" id="cName" name="name" placeholder="e.g. Engr. Babatunde Lawal" required autocomplete="name" />
-        <span class="form-error" id="nameError"></span>
-      </div>
-      <div class="form-group">
-        <label for="cPhone">Contact Phone Number *</label>
-        <input type="tel" id="cPhone" name="phone" placeholder="e.g. 0803XXXXXXX" required autocomplete="tel" />
-        <span class="form-error" id="phoneError"></span>
-      </div>
-      <div class="form-group">
-        <label for="cAddress">Delivery Site Address *</label>
-        <textarea id="cAddress" name="address" rows="3" placeholder="Exact project site address, town, and landmark" required></textarea>
-        <span class="form-error" id="addressError"></span>
-      </div>
-      <div class="form-group">
-        <label for="cNote">Delivery Instructions <span class="optional">(Optional)</span></label>
-        <textarea id="cNote" name="note" rows="2" placeholder="Tipper access constraints, delivery schedule, etc."></textarea>
-      </div>
-
-      <div class="checkout-order-summary" id="checkoutOrderSummary"></div>
-
-      <div class="checkout-actions">
-        <button type="submit" class="btn btn--gold btn--full">
-          <span>Send Order via WhatsApp</span>
-        </button>
-        <p class="checkout-disclaimer">Your order will open directly with our Ratcon Quarry dispatch numbers (08055352334 / 08032196895).</p>
-      </div>
-    </form>
   </div>
-</div>
 
-<!-- ══════════════════════════════════════════════════════
+  <!-- ══════════════════════════════════════════════════════
      FLOATING ACTIONS & TOAST
 ══════════════════════════════════════════════════════ -->
-<div class="floating-ctas">
-  <a href="tel:+2348055352334" class="float-btn float-btn--call" aria-label="Call Customer Care">
-    <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-  </a>
-  <a href="https://wa.me/2348055352334" class="float-btn float-btn--wa" aria-label="WhatsApp" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.78 14.13c-.24.68-1.39 1.3-1.92 1.38-.49.08-1.12.11-3.23-.76-2.69-1.11-4.43-3.85-4.57-4.03-.13-.18-1.1-1.46-1.1-2.79 0-1.33.7-1.98.95-2.25.24-.27.53-.34.71-.34.18 0 .35 0 .5.01.16.01.38-.06.59.45.22.53.76 1.85.83 1.99.07.13.11.29.02.47-.09.18-.13.29-.26.44-.13.15-.28.34-.4.46-.13.13-.27.28-.12.54.15.26.68 1.12 1.45 1.81.99.89 1.83 1.16 2.09 1.29.26.13.41.11.56-.06.15-.18.66-.77.83-1.03.18-.26.35-.22.59-.13.24.09 1.54.73 1.81.86.26.13.44.2.5.31.06.12.06.69-.18 1.37z"/></svg>
-  </a>
-</div>
+  <div class="floating-ctas">
+    <a href="tel:+2348055352334" class="float-btn float-btn--call" aria-label="Call Customer Care">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+      </svg>
+    </a>
+    <a href="https://wa.me/2348055352334" class="float-btn float-btn--wa" aria-label="WhatsApp" target="_blank"
+      rel="noopener">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.78 14.13c-.24.68-1.39 1.3-1.92 1.38-.49.08-1.12.11-3.23-.76-2.69-1.11-4.43-3.85-4.57-4.03-.13-.18-1.1-1.46-1.1-2.79 0-1.33.7-1.98.95-2.25.24-.27.53-.34.71-.34.18 0 .35 0 .5.01.16.01.38-.06.59.45.22.53.76 1.85.83 1.99.07.13.11.29.02.47-.09.18-.13.29-.26.44-.13.15-.28.34-.4.46-.13.13-.27.28-.12.54.15.26.68 1.12 1.45 1.81.99.89 1.83 1.16 2.09 1.29.26.13.41.11.56-.06.15-.18.66-.77.83-1.03.18-.26.35-.22.59-.13.24.09 1.54.73 1.81.86.26.13.44.2.5.31.06.12.06.69-.18 1.37z" />
+      </svg>
+    </a>
+  </div>
 
-<div class="toast" id="toast" role="alert" aria-live="polite"></div>
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
 
-<script src="app.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
+
 </html>
