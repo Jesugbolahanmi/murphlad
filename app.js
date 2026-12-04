@@ -208,9 +208,9 @@ function initCartTriggers() {
 
         const origHTML = addBtn.innerHTML;
         addBtn.innerHTML = '<span>Added!</span>';
-        addBtn.style.background = 'var(--gold)';
-        addBtn.style.color = 'var(--gold-text)';
-        addBtn.style.borderColor = 'var(--gold)';
+        addBtn.style.background = 'var(--accent)';
+        addBtn.style.color = 'var(--accent-text)';
+        addBtn.style.borderColor = 'var(--accent)';
         setTimeout(() => {
           addBtn.innerHTML = origHTML;
           addBtn.style.background = '';
