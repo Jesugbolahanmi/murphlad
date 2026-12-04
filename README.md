@@ -25,6 +25,7 @@ The website is structured into a 5-page editorial format:
 2. **`products.html` (Materials Catalog):**
    - Complete inventory of all 8 core quarry materials
    - Category filtering: **All Aggregates**, **Granite Fractions**, **Fills & Dust**, **Road Base & Asphalt**
+   - Live material search that combines with category filters and reports matching results
    - Dynamic quantity (tonnage) selector with instant add-to-order functionality
    - Order drawer with real-time tally and direct WhatsApp order generation
 
@@ -66,6 +67,7 @@ The website is structured into a 5-page editorial format:
 - **Cross-Page Persistent Cart (`localStorage`):** Customers can browse between pages while their selected aggregates, tonnages, and cart items remain saved.
 - **WhatsApp Direct Dispatch:** One-click checkout formats customer details, project address, and itemized tonnage list into a pre-filled WhatsApp message dispatched directly to Murphlad customer care lines (`08055352334` / `08032196895`).
 - **Dark & Light Mode:** Theme switch with smooth CSS variable transitions and persistent theme storage in browser `localStorage`.
+- **Editorial Monochrome UI:** Soft stone-toned day surfaces, clearer image contrast, fast page reveals and hover motion, and reduced-motion support keep the experience premium and responsive.
 - **Zero External Font/Icon Dependencies:** All icons are implemented as clean inline SVGs, preventing blank font boxes and ensuring offline resilience.
 - **Critical CSS Inlined:** Navigation and mobile drawer layouts are protected against layout shifts on initial load.
 

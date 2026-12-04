@@ -37,38 +37,16 @@ const $ = (sel, ctx = document) => ctx.querySelector(sel);
 const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
 /* ══════════════════════════════════════════════════════════
-   1. PAGE TRANSITIONS (Stone Veil)
+   1. QUICK PAGE REVEAL
 ══════════════════════════════════════════════════════ */
 (function initPageTransitions() {
   const veil = $('.page-transition');
   if (!veil) return;
 
-  // Reveal page
   window.addEventListener('DOMContentLoaded', () => {
-    setTimeout(() => {
+    requestAnimationFrame(() => {
       veil.classList.add('out');
-    }, 60);
-  });
-
-  // Intercept local HTML links
-  document.addEventListener('click', (e) => {
-    const link = e.target.closest('a');
-    if (!link) return;
-    const href = link.getAttribute('href');
-
-    if (
-      href &&
-      href.endsWith('.html') &&
-      !href.startsWith('http') &&
-      !href.startsWith('//') &&
-      link.target !== '_blank'
-    ) {
-      e.preventDefault();
-      veil.classList.remove('out');
-      setTimeout(() => {
-        window.location.href = href;
-      }, 300);
-    }
+    });
   });
 })();
 
@@ -506,6 +484,35 @@ function initCategoryFilter() {
   const filterBtns = $$('.filter-btn');
   const cards = $$('.product-card');
   if (!filterBtns.length || !cards.length) return;
+  const searchInput = $('#productSearch');
+  const resultsLabel = $('#catalogResults');
+  const emptyState = $('#catalogEmpty');
+  let activeFilter = 'all';
+
+  function applyFilters() {
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    let visibleCount = 0;
+
+    cards.forEach((card, i) => {
+      const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
+      const matchesSearch = !query || card.textContent.toLowerCase().includes(query);
+      const matches = matchesCategory && matchesSearch;
+
+      if (matches) {
+        visibleCount += 1;
+        card.classList.remove('hidden');
+        card.classList.remove('in-view');
+        setTimeout(() => card.classList.add('in-view'), 30 + i * 35);
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+
+    if (resultsLabel) {
+      resultsLabel.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? 'material' : 'materials'}`;
+    }
+    if (emptyState) emptyState.hidden = visibleCount > 0;
+  }
 
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -515,20 +522,13 @@ function initCategoryFilter() {
       });
       btn.classList.add('active');
       btn.setAttribute('aria-selected', 'true');
-
-      const filter = btn.dataset.filter;
-      cards.forEach((card, i) => {
-        const match = filter === 'all' || card.dataset.category === filter;
-        if (match) {
-          card.classList.remove('hidden');
-          card.classList.remove('in-view');
-          setTimeout(() => card.classList.add('in-view'), 30 + i * 35);
-        } else {
-          card.classList.add('hidden');
-        }
-      });
+      activeFilter = btn.dataset.filter;
+      applyFilters();
     });
   });
+
+  if (searchInput) searchInput.addEventListener('input', applyFilters);
+  applyFilters();
 }
 
 /* ══════════════════════════════════════════════════════════

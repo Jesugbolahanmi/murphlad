@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="style.css?v=4" />
   <style>
     *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; padding: 0; background-color: #ffffff; color: #0a0a0a; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    body { margin: 0; padding: 0; }
     .mobile-menu-drawer { display: none !important; }
     .mobile-menu-drawer.open { display: flex !important; }
     @media (min-width: 1025px) {
@@ -118,7 +118,7 @@
      PAGE HERO
 ══════════════════════════════════════════════════════ -->
 <section class="page-hero">
-  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1600&q=80')"></div>
+  <div class="page-hero-bg" style="background-image:url('images/granite-38.jpg')"></div>
   <div class="container page-hero-content">
     <div class="page-breadcrumb">
       <a href="index.html">Home</a>
@@ -141,6 +141,17 @@
   <div class="container">
 
     <!-- Category Filters -->
+    <div class="catalog-tools">
+      <label class="catalog-search" for="productSearch">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.71.71l.27.28v.78L20 21.49 21.49 20l-5.99-6zm-5 0A4.5 4.5 0 1 1 10.5 5a4.5 4.5 0 0 1 0 9z"/></svg>
+        <input id="productSearch" type="search" placeholder="Search materials, grades or uses" autocomplete="off" aria-label="Search materials" />
+      </label>
+      <div class="catalog-tools-meta">
+        <span class="catalog-results" id="catalogResults" aria-live="polite">Showing 8 materials</span>
+        <span class="catalog-tools-note">All orders are confirmed by our quarry desk</span>
+      </div>
+    </div>
+
     <div class="filter-bar" role="tablist" aria-label="Material categories">
       <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Materials (8)</button>
       <button class="filter-btn" data-filter="granite" role="tab" aria-selected="false">Granite Stones (4)</button>
@@ -154,7 +165,7 @@
       <!-- 1. Granite 3/8" -->
       <article class="product-card reveal-card" data-category="granite">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="Granite 3/8 inch crushed stone aggregate" loading="lazy" />
+          <img class="product-img" src="images/granite-38.jpg" alt="Granite 3/8 inch crushed stone aggregate" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Fine Concrete</span>
           </div>
@@ -183,7 +194,7 @@
       <!-- 2. Granite 1/2" -->
       <article class="product-card reveal-card" data-category="granite">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1565008576549-57569a49371d?w=600&q=80" alt="Granite 1/2 inch aggregate" loading="lazy" />
+          <img class="product-img" src="images/granite-12.jpg" alt="Granite 1/2 inch aggregate" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Structural Grade</span>
           </div>
@@ -212,7 +223,7 @@
       <!-- 3. Granite 3/4" Down -->
       <article class="product-card reveal-card" data-category="granite">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Granite 3/4 down aggregate" loading="lazy" />
+          <img class="product-img" src="images/granite-34d.jpg" alt="Granite 3/4 down aggregate" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">High Compaction</span>
           </div>
@@ -241,7 +252,7 @@
       <!-- 4. Granite 3/4" Up -->
       <article class="product-card reveal-card" data-category="granite">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600&q=80" alt="Granite 3/4 up aggregate" loading="lazy" />
+          <img class="product-img" src="images/granite-34u.jpg" alt="Granite 3/4 up aggregate" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Drainage &middot; Heavy</span>
           </div>
@@ -270,7 +281,7 @@
       <!-- 5. Stone Dust -->
       <article class="product-card reveal-card" data-category="fills">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Stone dust quarry fine filler" loading="lazy" />
+          <img class="product-img" src="images/stone-dust.jpg" alt="Stone dust quarry fine filler" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Interlocking Bedding</span>
           </div>
@@ -299,7 +310,7 @@
       <!-- 6. Stone Base -->
       <article class="product-card reveal-card" data-category="roadbase">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Stone base compacted road foundation" loading="lazy" />
+          <img class="product-img" src="images/stone-base.jpg" alt="Stone base compacted road foundation" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Sub-Base Standard</span>
           </div>
@@ -328,7 +339,7 @@
       <!-- 7. Hardcore -->
       <article class="product-card reveal-card" data-category="fills">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80" alt="Hardcore construction site fill" loading="lazy" />
+          <img class="product-img" src="images/hardcore.jpg" alt="Hardcore construction site fill" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Foundation Fill</span>
           </div>
@@ -357,7 +368,7 @@
       <!-- 8. Asphalt -->
       <article class="product-card reveal-card" data-category="roadbase">
         <div class="product-img-wrap">
-          <img class="product-img" src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?w=600&q=80" alt="Hot-mix asphalt roadway paving" loading="lazy" />
+          <img class="product-img" src="images/asphalt-hotmix.jpg" alt="Hot-mix asphalt roadway paving" loading="lazy" />
           <div class="product-img-overlay">
             <span class="product-grade-badge">Asphalt Concrete</span>
           </div>
@@ -384,6 +395,7 @@
       </article>
 
     </div>
+    <p class="catalog-empty" id="catalogEmpty" hidden>No materials match that search. Try another name, grade or use.</p>
   </div>
 </section>
 
